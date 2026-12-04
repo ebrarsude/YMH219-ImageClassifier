@@ -226,4 +226,4 @@ Modeli silmek için bu klasörü silmeniz yeterlidir; uygulama bir sonraki açı
 
 - `Kaynaklar/mobilenetv2-7.onnx`: ONNX Model Zoo, Apache License 2.0 (`Kaynaklar/LICENSE-mobilenetv2.txt`)
 - `VeriSeti/`: Fruits-360, Mihai Oltean, CC BY-SA 4.0 (`VeriSeti/KAYNAK.md`)
-
+.
